@@ -1,1 +1,5 @@
-Welcome to the SanShanBlog-Web wiki!
+这里是SanshanBlog的帮助文档
+
+暂时还没时间搞
+
+如果你发现了bug 你可以通过发email或者直接提issue的方式告诉我
